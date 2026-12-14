@@ -1,2 +1,2 @@
 # yangi
-# yangi
+# yangi# vazifa-tayyor
